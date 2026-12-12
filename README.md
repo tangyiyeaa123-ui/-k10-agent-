@@ -1,5 +1,9 @@
 # UNIHIKER K10 · Agent 实时状态看板（Antigravity + Codex）
 
+<p align="center">
+  <strong>简体中文</strong> | <a href="README.en.md">English</a>
+</p>
+
 一款纯局域网运行的桌面 AI Agent 实时状态显示器，基于 **DFRobot 行空板 K10（UNIHIKER K10 / ESP32-S3）**。  
 通过 2.8 寸 320×240 横屏彩屏 + 板载 3 颗 RGB 氛围灯，实时展示本机 **Antigravity** 和 **Codex** 的思考思路、正在调用的工具与命令、耗时、工具计数以及完成后的结果摘要——并附带一套 **100% 免支撑、纯免螺丝卡扣式 3D 打印外壳**（专为屏幕脱落后仅靠排线连接的情况设计了免胶三明治夹持与排线避让结构）。
 
