@@ -1,0 +1,15 @@
+# Wi-Fi credentials & local LAN IP (NEVER commit real secrets)
+firmware/k10_agent_monitor/secrets.h
+
+# Unused draft header
+firmware/k10_agent_monitor/types.h
+
+# Third-party reference downloads (DFRobot official STL/case archives)
+enclosure/ref/
+
+# Build / OS / Editor junk
+*.log
+.DS_Store
+Thumbs.db
+node_modules/
+build/
